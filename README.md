@@ -1,3 +1,4 @@
+![Macdonald Chigutiro - Full-Stack Developer](assets/github-banner.png)
 <div align="center">
 
 # 👋 Hi, I'm Macdonald Chigutiro
