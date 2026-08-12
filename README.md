@@ -164,17 +164,7 @@ https://github.com/macdonaldchigutiro/BECMS
 
 ---
 
-## 📊 GitHub Activity
 
-<div align="center">
-
-![Macdonald's GitHub stats](https://github-readme-stats.vercel.app/api?username=macdonaldchigutiro&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=macdonaldchigutiro&layout=compact&hide_border=true)
-
-</div>
-
----
 
 ## 🎯 Current Focus
 
