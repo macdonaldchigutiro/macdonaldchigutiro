@@ -60,108 +60,80 @@ frontend → working system**.
 
 # 🚀 Featured Projects
 
-## 🏥 CareSphere UK
+## 🏥 [CareSphere UK](https://github.com/macdonaldchigutiro/CareSphere-UK)
 
 ### Digital Care Management Platform
 
-A modern care-management platform designed for UK care services,
-combining operational management, service-user information and
-care-provider functionality.
+A modern care-management platform designed for UK care services, combining operational management, service-user information and care-provider functionality.
 
-**Technology:** Django • Next.js • PostgreSQL • Docker
+**Tech:** Django • Next.js • PostgreSQL • Docker
 
-**Key areas:**
+**Highlights:**
 
-- Care provider management
-- Service-user information
-- Administrative workflows
-- Secure backend architecture
-- Modern web interface
-- Role-based system design
-
-➡️ **Repository:**  
-https://github.com/macdonaldchigutiro/CareSphere-UK
+* Care provider management
+* Service-user information
+* Administrative workflows
+* Role-based system design
+* Modern web interface
+* Backend/API architecture
 
 ---
 
-## ⚖️ KNP Legal CRM
+## ⚖️ [KNP Legal CRM](https://github.com/macdonaldchigutiro/knp-legal-crm)
 
 ### Legal Practice Management System
 
-A professional digital platform designed to help law firms manage
-clients, matters, consultations, documents and administrative
-workflows.
+A professional digital platform designed to support law-firm operations, client management, consultations, documents and administrative workflows.
 
-**Technology:** Next.js • TypeScript • Supabase • PostgreSQL
+**Tech:** Next.js • TypeScript • Supabase • PostgreSQL
 
-**Key areas:**
+**Highlights:**
 
-- Client management
-- Consultation management
-- Legal matter tracking
-- Administrative dashboard
-- Authentication
-- Analytics and reporting
-
-➡️ **Repository:**  
-https://github.com/macdonaldchigutiro/knp-legal-crm
+* Client management
+* Consultation management
+* Legal matter tracking
+* Administrative dashboard
+* Authentication
+* Reporting and analytics
 
 ---
 
-## 🎟️ Eventra
+## 🎟️ [Eventra](https://github.com/macdonaldchigutiro/Eventra)
 
 ### Event Services Marketplace
 
-A multi-role marketplace connecting customers with event-service
-providers including DJs, MCs, decorators and photographers.
+A multi-role marketplace connecting customers with event-service providers such as DJs, MCs, decorators and photographers.
 
-**Technology:** Flutter • Django • REST API • PostgreSQL
+**Tech:** Flutter • Dart
 
-**Platform roles:**
+**Highlights:**
 
-- 👤 Customers
-- 🏪 Vendors
-- 🛡️ Administrators
-
-**Features include:**
-
-- Vendor discovery
-- Reviews
-- Quotes
-- Live communication
-- Multi-currency support
-- Event-service marketplace functionality
-
-➡️ **Repository:**  
-https://github.com/macdonaldchigutiro/Eventra
+* Customer, vendor and admin roles
+* Vendor discovery
+* Quotes and service requests
+* Reviews
+* Live communication
+* Multi-currency support
 
 ---
 
-## ⛓️ SBECMS
+## ⛓️ [SBECMS](https://github.com/macdonaldchigutiro/BECMS)
 
 ### Supermarkets Blockchain-Enabled Change Management System
 
-A blockchain-oriented system designed for recording, managing and
-auditing customer change transactions across supermarket outlets.
+A blockchain-oriented prototype designed to record, manage and audit customer change transactions across multiple supermarket outlets.
 
-The system explores how distributed-ledger concepts can improve
-accountability and transparency in retail change management.
+**Tech:** HTML • CSS • JavaScript • Bootstrap • Web3
 
-**Technology:** HTML • CSS • JavaScript • Bootstrap • Web3
+**Highlights:**
 
-**Features include:**
-
-- Super-admin dashboard
-- Supermarket management
-- Cashier accounts
-- Change-in transactions
-- Change-out transactions
-- Transaction history
-- Reporting and exports
-- Role-based dashboards
-
-➡️ **Repository:**  
-https://github.com/macdonaldchigutiro/BECMS
+* Super Admin dashboard
+* Supermarket management
+* Cashier management
+* Add Change / Take Change
+* Transaction history
+* Reporting and exports
+* Role-based dashboards
 
 ---
 
